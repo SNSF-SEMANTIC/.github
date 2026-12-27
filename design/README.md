@@ -48,6 +48,16 @@ The wordmark is SEMANTIC set in Sora Bold. Its **E is made of three bars**, like
 - **Never:** recolour the bars, separate the E from the word, set the name in another font, add effects, or put the colour wordmark on a coloured fill (use a mono version).
 - In running text the name is written SEMANTIC, plain.
 
+### Icons of the installed systems
+
+Each installed system has the mark with a small white letter at the bottom right: **R** for RECORDER, **C** for CONTROLLER, **W** for the Workstation (the PROCESSOR and its installer).
+
+| System | Android | PC, 48px and larger | PC, 32px and smaller |
+|---|---|---|---|
+| RECORDER | [`android`](logo/semantic-icon-recorder-android.svg) | [`pc`](logo/semantic-icon-recorder-pc.svg) | [`small`](logo/semantic-icon-recorder-small.svg) |
+| CONTROLLER | [`android`](logo/semantic-icon-controller-android.svg) | [`pc`](logo/semantic-icon-controller-pc.svg) | [`small`](logo/semantic-icon-controller-small.svg) |
+| Workstation | [`android`](logo/semantic-icon-workstation-android.svg) | [`pc`](logo/semantic-icon-workstation-pc.svg) | [`small`](logo/semantic-icon-workstation-small.svg) |
+
 ## Colour
 
 The interface itself is ink on paper. Hue appears only where it carries data: **who** did something, or **who with whom**.
